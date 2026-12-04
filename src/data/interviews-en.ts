@@ -3,6 +3,19 @@ import type { MediaInterview } from "@/types";
 // English-language media interviews & coverage — sourced from CEIBS faculty page
 // Ordered newest to oldest (2020–2026)
 export const englishInterviews: MediaInterview[] = [
+  // === 2026 ===
+  {
+    id: 45,
+    titleZh: "《南华早报》：朱天以西方数据反驳「中国冲击2.0」论",
+    titleEn: "Data suggests ‘China Shock 2.0’ narrative overblown: Chinese scholar",
+    date: "2026-12-02",
+    sourceZh: "南华早报",
+    sourceEn: "South China Morning Post",
+    descriptionZh: "《南华早报》报道朱天教授12月1日在中欧国际工商学院「2026欧洲区域经济研究报告发布暨CLF50冬季会议」上的主旨演讲「中国产业升级与世界经济：竞争、增长和就业」。他援引2021—2025年美国、欧盟、德国、日本平均失业率处于近30年最低、实际人均GDP增速高于中国入世后十年，以及德国与韩国汽车出口、大众丰田宝马全球销量仍保持增长等数据，指出中国产业升级对发达经济体整体增长和就业的冲击被明显高估；并主张相比压减产能，更应以积极的财政与货币政策大幅扩大内需。",
+    descriptionEn: "SCMP covered Prof. Zhu Tian’s keynote speech at a CEIBS conference in Shanghai on December 1, where he argued that fears of a ‘China Shock 2.0’ sweeping Western economies are overblown. Citing average unemployment rates in the US, EU, Germany and Japan at 30-year lows during 2021-2025, faster real per capita GDP growth than in the decade after China joined the WTO, and continued growth in German and Korean car exports, he said China’s industrial upgrading has had a greatly exaggerated impact on advanced economies’ overall growth and employment. He called for more proactive fiscal and monetary policies to expand domestic demand rather than cutting industrial capacity.",
+    url: "https://www.scmp.com/economy/china-economy/article/3376534/economic-data-west-refutes-china-shock-20-narrative-chinese-scholar",
+    language: "en",
+  },
   {
     id: 44,
     titleZh: "中国称经济增长强劲，但官方数据再遭各方质疑",
@@ -15,7 +28,6 @@ export const englishInterviews: MediaInterview[] = [
     url: "https://www.wsj.com/economy/china-claims-strong-economic-growth-but-skeptics-question-official-figures-22e583db",
     language: "en",
   },
-  // === 2026 ===
   {
     id: 43,
     titleZh: "法新社：朱天谈欧盟贸易特使访华与中欧贸易失衡",
