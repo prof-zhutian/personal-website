@@ -1,8 +1,20 @@
 import type { Article } from "@/types";
 
-// 朱天发表的中文文章（按时间倒序，共38篇）
-// Zhu Tian's Chinese articles (sorted newest first, 38 total)
+// 朱天发表的中文文章（按时间倒序，共39篇）
+// Zhu Tian's Chinese articles (sorted newest first, 39 total)
 export const articles: Article[] = [
+  {
+    id: 39,
+    titleZh: "朱天：被高估的「中国冲击」，被误读的贸易顺差",
+    titleEn: "The Exaggerated 'China Shock' and the Misread Trade Surplus",
+    excerptZh: "本文根据2026年12月1日「2026欧洲区域经济研究报告发布暨CLF50冬季会议」上的主旨演讲整理而成。文中以国际比较数据说明：德国汽车出口额在中国汽车出口爆发期间不降反升，大众、丰田、宝马等国际车企全球销量多数保持增长；2021—2025年美国、欧盟、德国、日本平均失业率降至近30年来最低，西方经济增速反而在加快——中国产业升级对发达经济体整体增长和就业的冲击被明显高估。中国巨额货物贸易顺差（2025年占GDP的6.1%）主要反映外需强、内需弱的宏观失衡，而非竞争力强弱；顺差国增长未必快、逆差国增长未必慢。化解之道不在压产能，而在以更加积极的财政与货币政策扩大内需，既有利于国内增长，也有助于降低顺差、缓解中欧经贸摩擦。",
+    excerptEn: "Based on Prof. Zhu Tian's keynote speech at the CLF50 winter conference on December 1, 2026, this essay uses international comparisons to show that the 'China Shock' is greatly exaggerated: German car export value rose during the years of China's auto export boom, global sales of Volkswagen, Toyota, BMW and most other major carmakers kept growing, and average unemployment rates in the US, EU, Germany and Japan fell to 30-year lows in 2021-2025 while Western growth accelerated. China's large goods trade surplus (6.1% of GDP in 2025) reflects macroeconomic imbalance - strong external demand amid weak domestic demand - rather than competitiveness; surplus countries do not necessarily grow faster, nor deficit countries slower. The remedy is not to cut capacity but to expand domestic demand with more proactive fiscal and monetary policies, which would support growth, reduce the surplus, and ease trade frictions with Europe.",
+    date: "2026-12-07",
+    sourceZh: "中欧陆家嘴",
+    sourceEn: "CEIBS Lujiazui Institute",
+    sourceUrl: "https://mp.weixin.qq.com/s?__biz=MzI1MzA4OTQ1Mw==&mid=2716615517&idx=1&sn=a8749c65e708c05c489cc0d5ec9dbcf7&chksm=cc10d736800512881c6fa584a96868abf6dfac1da17852d7abc6604348c045335800e0de1fb7",
+    language: "zh",
+  },
   {
     id: 38,
     titleZh: "物价转正、利润暴增，我们真的摆脱通缩压力了吗？",
