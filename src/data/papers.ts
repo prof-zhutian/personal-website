@@ -4,6 +4,17 @@ import type { JournalPaper } from "@/types";
 // Source: CEIBS Faculty CV (https://www.ceibs.edu/facultyCV/ztian/index.htm)
 export const journalPapers: JournalPaper[] = [
   {
+    id: 19,
+    authors: "Tian Zhu",
+    title: "Rethinking the conventional wisdom on China's consumption, domestic demand, and macroeconomic policy",
+    journal: "China Economic Journal",
+    year: 2026,
+    pages: "1-14",
+    doi: "10.1080/17538963.2027.2776865",
+    abstract:
+      "This paper challenges the prevailing view that China's post-Covid economic downturn stems from a structurally low consumption rate and excessive investment. It argues that the core problem is not an imbalance between consumption, investment, and exports, but rather a shortfall in aggregate demand relative to the economy's production capacity, resulting from the policy-induced sharp contraction in real estate investment. It concludes that counter-cyclical macroeconomic policy should focus on expanding the total volume of demand rather than altering its composition. In particular, large-scale, unconditional consumption vouchers funded by central-government bonds could effectively boost household spending and stimulate productive investment, helping to reverse deflationary expectations and restore confidence in the economy.",
+  },
+  {
     id: 1,
     authors: "Pingyao Lai, Tian Zhu",
     title: "Deflating China's Nominal GDP: 2004–2018",
