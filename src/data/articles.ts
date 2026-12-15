@@ -1,8 +1,20 @@
 import type { Article } from "@/types";
 
-// 朱天发表的中文文章（按时间倒序，共39篇）
-// Zhu Tian's Chinese articles (sorted newest first, 39 total)
+// 朱天发表的中文文章（按时间倒序，共40篇）
+// Zhu Tian's Chinese articles (sorted newest first, 40 total)
 export const articles: Article[] = [
+  {
+    id: 40,
+    titleZh: "扩大内需，方向明确之后关键在力度",
+    titleEn: "Expanding Domestic Demand: With the Direction Clear, the Key Is Scale",
+    excerptZh: "发表于《财新周刊》观点频道。文章指出，12月10日结束的中央经济工作会议将实施扩大内需战略和就业优先战略摆在突出位置，提出实施更加积极有效的财政政策和适度宽松的货币政策，并推出促进居民增收、提高养老金、向困难群众发放一次性生活补助、稳定房地产市场、加大对地方财政转移支付等一系列措施。过去几年扩大内需已成为社会共识，宏观经济政策也一直朝此努力，但内需迟迟未能明显回升。作者强调，下一步需特别关注政策的规模和力度：宏观经济政策的效果不仅取决于方向和工具，更取决于力度能否与经济面临的问题规模相匹配；要使政策力度与需求缺口的规模相匹配，打破需求收缩的负循环，让中国经济重新进入消费、投资和收入增长相互促进的良性循环。",
+    excerptEn: "Published in the opinion section of Caixin Weekly. The article notes that the Central Economic Work Conference concluded on December 10 put expanding domestic demand and employment-first strategy in a prominent position, calling for more proactive and effective fiscal policy and moderately loose monetary policy, along with measures to raise household incomes, increase pensions, deliver one-off living subsidies to those in difficulty, stabilise the property market, and increase fiscal transfers to local governments. Expanding domestic demand has become a social consensus in recent years and macroeconomic policy has long moved in this direction, yet demand has been slow to recover. The author stresses that the next step is to focus on the scale and strength of policy: its effectiveness depends not only on direction and instruments but on whether its magnitude matches the scale of the problem. Policy must be matched to the size of the demand shortfall, break the vicious cycle of contracting demand, and return the economy to a virtuous circle in which consumption, investment, and income growth reinforce one another.",
+    date: "2026-12-14",
+    sourceZh: "财新周刊",
+    sourceEn: "Caixin Weekly",
+    sourceUrl: "https://opinion.caixin.com/2026-12-14/102515036.html",
+    language: "zh",
+  },
   {
     id: 39,
     titleZh: "朱天：被高估的「中国冲击」，被误读的贸易顺差",
