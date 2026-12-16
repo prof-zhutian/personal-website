@@ -1,8 +1,20 @@
 import type { Article } from "@/types";
 
-// 朱天发表的中文文章（按时间倒序，共40篇）
-// Zhu Tian's Chinese articles (sorted newest first, 40 total)
+// 朱天发表的中文文章（按时间倒序，共41篇）
+// Zhu Tian's Chinese articles (sorted newest first, 41 total)
 export const articles: Article[] = [
+  {
+    id: 41,
+    titleZh: "为什么说中国经济非常有解？",
+    titleEn: "Why China's Economy Is Very Much Solvable",
+    excerptZh: "本文根据朱天教授2026年11月22日在中欧EMBA首届顾问委员会第二次会议上的主题分享《中国经济之解》整理。文章指出，中国经济的问题并非无解，关键在于正确认识问题，并以足够的政策力度填补数万亿元级的需求缺口。作者以数据说明当前「供强需弱」与「K型分化」：2026年前三季度高技术制造业增加值增长14.3%、机电产品出口增长23.7%，但社会消费品零售总额仅增长1.1%、固定资产投资下降7.2%、房地产开发投资下降20.6%；电子设备制造业利润增长103.8%，汽车制造业利润却下降22.8%。需求萎缩的根源是房地产大幅下滑——2021至2025年房地产开发投资累计下降近40%、减少约5.9万亿元（约相当于2025年GDP的4%），土地出让收入由8.7万亿元降至4.2万亿元，70城二手住宅价格累计下跌约22.5%。作者逐一厘清四个认知误区：把总量不足当作消费与投资比例失衡、把需求分化当作新旧动能转换的必然阵痛、把行业构成差异误读为「国进民退」、把发债刺激视为饮鸩止渴。他主张中央政府大幅举债，从三方面提振需求：向居民发放不限用途的消费券（每人3000元、总规模约4.2万亿元）、以万亿资金收购存量住房转为廉租房、以万亿级转移支付填补地方财政缺口；政策目标可设为名义GDP增速达到7%，以此打破需求收缩的负循环，待经济持续恢复后再逐步退出。",
+    excerptEn: "Based on Prof. Zhu Tian's talk on 'The Solution to China's Economy' at the second meeting of the first advisory committee of CEIBS EMBA on November 22, 2026, this article argues that China's economic problems are far from unsolvable: the key is to diagnose them correctly and to fill a shortfall in aggregate demand worth several trillion yuan with sufficiently forceful policy. The author documents the current 'strong supply, weak demand' pattern and K-shaped divergence: in the first three quarters of 2026, value added in high-tech manufacturing grew 14.3% and exports of electromechanical products 23.7%, while retail sales of consumer goods rose only 1.1%, fixed-asset investment fell 7.2%, and real estate development investment fell 20.6%; profits in electronics rose 103.8% while those in auto manufacturing fell 22.8%. The root cause of shrinking demand is the sharp decline in real estate: from 2021 to 2025, real estate development investment fell by nearly 40% cumulatively, a reduction of about 5.9 trillion yuan (roughly 4% of 2025 GDP), land-sale revenue dropped from 8.7 trillion to 4.2 trillion yuan, and second-hand home prices in 70 cities fell about 22.5%. The article clarifies four widespread misconceptions: mistaking an aggregate demand shortfall for an imbalance between consumption and investment, treating demand divergence as an inevitable pain of switching between old and new growth drivers, reading sectoral composition effects as 'the state advancing and the private sector retreating', and dismissing deficit-financed stimulus as poison. The author calls for large-scale central-government borrowing to boost demand in three ways: unconditional consumption vouchers (3,000 yuan per person, about 4.2 trillion yuan in total), trillion-scale funds to purchase existing housing for conversion into affordable rental housing, and trillion-scale transfers to close local fiscal gaps. He proposes a target of 7% nominal GDP growth to break the vicious cycle of contracting demand, with the stimulus withdrawn once recovery is sustained.",
+    date: "2026-12-16",
+    sourceZh: "中欧EMBA",
+    sourceEn: "CEIBS EMBA",
+    sourceUrl: "https://mp.weixin.qq.com/s?__biz=MzE5ODEwNTYyNg==&mid=2247514600&idx=1&sn=f1b751569b143f0546c5e6312b418c95&chksm=97aa65d87a29bec149c1131dc6c337a9659a46deb07465cc4c8e34f1182327d45f593aead6cf",
+    language: "zh",
+  },
   {
     id: 40,
     titleZh: "扩大内需，方向明确之后关键在力度",
